@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "myprogram": {
+      "type": "http",
+      "url": "https://my-program.app/mcp"
+    }
+  }
+}

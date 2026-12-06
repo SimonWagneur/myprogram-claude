@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "myprogram",
+  "version": "1.0.0",
+  "description": "Your MyProgram training and nutrition account in Claude: read your week, write or adjust your programs and sessions, log your meals and compare what you eat with what you burn.",
+  "author": {
+    "name": "MyProgram",
+    "email": "info@my-program.app",
+    "url": "https://my-program.app"
+  },
+  "homepage": "https://my-program.app/en/assistants/",
+  "repository": "https://github.com/SimonWagneur/myprogram-claude",
+  "license": "LicenseRef-Proprietary",
+  "privacyPolicyUrl": "https://my-program.app/en/privacy-policy/",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "training",
+    "workout",
+    "fitness",
+    "nutrition",
+    "calories",
+    "meal-logging",
+    "strength",
+    "crossfit",
+    "running"
+  ]
+}

@@ -10,7 +10,7 @@ et cinq skills qui disent à Claude comment s'en servir.
 plugins/myprogram/.claude-plugin/plugin.json
 plugins/myprogram/.mcp.json            le serveur, en HTTP ; OAuth par enregistrement dynamique
 plugins/myprogram/skills/*/SKILL.md    getting-started, training-programs, nutrition, weekly-review, app-help
-plugins/myprogram/assets/icon.png      l'icône de l'app (1024 px)
+plugins/myprogram/.claude-plugin/icon.png  l'icône de l'app (1024 px), là où le répertoire la cherche
 plugins/myprogram/README.md            la fiche, pour qui l'installe et pour la revue du répertoire
 ```
 

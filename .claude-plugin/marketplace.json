@@ -12,7 +12,7 @@
       "name": "myprogram",
       "source": "./plugins/myprogram",
       "description": "Your MyProgram training and nutrition account in Claude: read your week, write or adjust your programs and sessions, log your meals and compare what you eat with what you burn.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "health",
       "homepage": "https://my-program.app/en/assistants/"
     }
